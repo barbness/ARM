@@ -1,0 +1,1326 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>userForm</class>
+ <widget class="QWidget" name="userForm">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>842</width>
+    <height>582</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout_2">
+   <item>
+    <widget class="QScrollArea" name="scrollArea">
+     <property name="widgetResizable">
+      <bool>true</bool>
+     </property>
+     <widget class="QWidget" name="scrollAreaWidgetContents">
+      <property name="geometry">
+       <rect>
+        <x>0</x>
+        <y>0</y>
+        <width>801</width>
+        <height>3397</height>
+       </rect>
+      </property>
+      <layout class="QVBoxLayout" name="verticalLayout">
+       <item>
+        <widget class="QLabel" name="announcementLabel_5">
+         <property name="text">
+          <string>Заполните регистрационную анкету:</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <layout class="QVBoxLayout" name="verticalLayout_3">
+         <item>
+          <layout class="QGridLayout" name="gridLayout_34">
+           <item row="0" column="0">
+            <widget class="QLabel" name="FIOLabel_5">
+             <property name="text">
+              <string>ФИО ребенка:</string>
+             </property>
+            </widget>
+           </item>
+           <item row="0" column="2">
+            <widget class="QLabel" name="birthDateLabel_5">
+             <property name="text">
+              <string>Дата рождения ребенка:</string>
+             </property>
+            </widget>
+           </item>
+           <item row="1" column="0">
+            <widget class="QLineEdit" name="FIOLineEdit_5"/>
+           </item>
+           <item row="1" column="2">
+            <widget class="QLineEdit" name="birthDateLineEdit_5"/>
+           </item>
+           <item row="2" column="0">
+            <widget class="QLabel" name="weight_8">
+             <property name="text">
+              <string>Вес ребенка:</string>
+             </property>
+            </widget>
+           </item>
+           <item row="2" column="1">
+            <widget class="QLabel" name="heightLabel_8">
+             <property name="text">
+              <string>Рост ребенка:</string>
+             </property>
+            </widget>
+           </item>
+           <item row="2" column="2">
+            <widget class="QLabel" name="FIOParentLabel_5">
+             <property name="text">
+              <string>ФИО родителя:</string>
+             </property>
+            </widget>
+           </item>
+           <item row="3" column="0">
+            <widget class="QLineEdit" name="weightLineEdit_8"/>
+           </item>
+           <item row="3" column="1">
+            <widget class="QLineEdit" name="heightLineEdit_5">
+             <property name="text">
+              <string/>
+             </property>
+            </widget>
+           </item>
+           <item row="3" column="2">
+            <widget class="QLineEdit" name="FIOParentLineEdit_5"/>
+           </item>
+          </layout>
+         </item>
+         <item>
+          <layout class="QVBoxLayout" name="verticalLayout_130">
+           <item>
+            <layout class="QVBoxLayout" name="verticalLayout_131">
+             <item>
+              <widget class="QLabel" name="whyAskedLabel_5">
+               <property name="sizePolicy">
+                <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+                 <horstretch>0</horstretch>
+                 <verstretch>0</verstretch>
+                </sizepolicy>
+               </property>
+               <property name="text">
+                <string>Что послужило поводом для обращения? Какие особенности развития, поведения,</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="label_154">
+               <property name="sizePolicy">
+                <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+                 <horstretch>0</horstretch>
+                 <verstretch>0</verstretch>
+                </sizepolicy>
+               </property>
+               <property name="text">
+                <string> формирования навыков вызывают у вас беспокойство? </string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </item>
+           <item>
+            <widget class="QTextEdit" name="whyAskedTextEdit_5">
+             <property name="sizePolicy">
+              <sizepolicy hsizetype="Preferred" vsizetype="Preferred">
+               <horstretch>0</horstretch>
+               <verstretch>0</verstretch>
+              </sizepolicy>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </item>
+         <item>
+          <layout class="QVBoxLayout" name="verticalLayout_132">
+           <item>
+            <layout class="QVBoxLayout" name="verticalLayout_133">
+             <item>
+              <widget class="QLabel" name="familyAnamnezLabel_5">
+               <property name="sizePolicy">
+                <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+                 <horstretch>0</horstretch>
+                 <verstretch>0</verstretch>
+                </sizepolicy>
+               </property>
+               <property name="text">
+                <string>Семейный анамнез: наличие речевых проблем у родителей/ близких родственников (заикание, </string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="label_155">
+               <property name="sizePolicy">
+                <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+                 <horstretch>0</horstretch>
+                 <verstretch>0</verstretch>
+                </sizepolicy>
+               </property>
+               <property name="text">
+                <string>невнятность речи, неправильное произношение речи, позднее начало речи (позже 3х лет) </string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </item>
+           <item>
+            <widget class="QTextEdit" name="familyAnamnezTextEdit_5">
+             <property name="sizePolicy">
+              <sizepolicy hsizetype="Preferred" vsizetype="Preferred">
+               <horstretch>0</horstretch>
+               <verstretch>0</verstretch>
+              </sizepolicy>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </item>
+        </layout>
+       </item>
+       <item>
+        <layout class="QVBoxLayout" name="verticalLayout_4">
+         <item>
+          <layout class="QVBoxLayout" name="verticalLayout_134">
+           <item>
+            <widget class="QLabel" name="label_156">
+             <property name="sizePolicy">
+              <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+               <horstretch>0</horstretch>
+               <verstretch>0</verstretch>
+              </sizepolicy>
+             </property>
+             <property name="text">
+              <string>Выберите один или несколько ответов, если это имело место: </string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <layout class="QGridLayout" name="gridLayout_49">
+             <item row="0" column="0" colspan="2">
+              <widget class="QCheckBox" name="checkBox_111">
+               <property name="sizePolicy">
+                <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+                 <horstretch>0</horstretch>
+                 <verstretch>0</verstretch>
+                </sizepolicy>
+               </property>
+               <property name="text">
+                <string>естественные роды в срок</string>
+               </property>
+              </widget>
+             </item>
+             <item row="0" column="2" colspan="3">
+              <widget class="QCheckBox" name="checkBox_112">
+               <property name="sizePolicy">
+                <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+                 <horstretch>0</horstretch>
+                 <verstretch>0</verstretch>
+                </sizepolicy>
+               </property>
+               <property name="text">
+                <string>преждевременные роды</string>
+               </property>
+              </widget>
+             </item>
+             <item row="0" column="5" colspan="2">
+              <widget class="QCheckBox" name="checkBox_157">
+               <property name="sizePolicy">
+                <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+                 <horstretch>0</horstretch>
+                 <verstretch>0</verstretch>
+                </sizepolicy>
+               </property>
+               <property name="text">
+                <string>длительный безводный период</string>
+               </property>
+              </widget>
+             </item>
+             <item row="1" column="0">
+              <widget class="QCheckBox" name="checkBox_158">
+               <property name="sizePolicy">
+                <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+                 <horstretch>0</horstretch>
+                 <verstretch>0</verstretch>
+                </sizepolicy>
+               </property>
+               <property name="text">
+                <string>запоздалые роды</string>
+               </property>
+              </widget>
+             </item>
+             <item row="1" column="1" colspan="2">
+              <widget class="QCheckBox" name="checkBox_159">
+               <property name="sizePolicy">
+                <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+                 <horstretch>0</horstretch>
+                 <verstretch>0</verstretch>
+                </sizepolicy>
+               </property>
+               <property name="text">
+                <string>кесарево сечение</string>
+               </property>
+              </widget>
+             </item>
+             <item row="1" column="3" colspan="4">
+              <widget class="QCheckBox" name="checkBox_160">
+               <property name="sizePolicy">
+                <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+                 <horstretch>0</horstretch>
+                 <verstretch>0</verstretch>
+                </sizepolicy>
+               </property>
+               <property name="text">
+                <string>родовая травма шейных отделов позвоночника</string>
+               </property>
+              </widget>
+             </item>
+             <item row="2" column="0" colspan="4">
+              <widget class="QCheckBox" name="checkBox_161">
+               <property name="sizePolicy">
+                <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+                 <horstretch>0</horstretch>
+                 <verstretch>0</verstretch>
+                </sizepolicy>
+               </property>
+               <property name="text">
+                <string>асфиксия различной степени выраженности</string>
+               </property>
+              </widget>
+             </item>
+             <item row="2" column="4" colspan="2">
+              <widget class="QCheckBox" name="checkBox_162">
+               <property name="sizePolicy">
+                <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+                 <horstretch>0</horstretch>
+                 <verstretch>0</verstretch>
+                </sizepolicy>
+               </property>
+               <property name="text">
+                <string>резус-конфликт</string>
+               </property>
+              </widget>
+             </item>
+             <item row="2" column="6">
+              <widget class="QCheckBox" name="checkBox_163">
+               <property name="sizePolicy">
+                <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+                 <horstretch>0</horstretch>
+                 <verstretch>0</verstretch>
+                </sizepolicy>
+               </property>
+               <property name="text">
+                <string>гипоксия</string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </item>
+          </layout>
+         </item>
+         <item>
+          <layout class="QVBoxLayout" name="verticalLayout_135">
+           <item>
+            <widget class="QLabel" name="label_157">
+             <property name="sizePolicy">
+              <sizepolicy hsizetype="Preferred" vsizetype="Preferred">
+               <horstretch>0</horstretch>
+               <verstretch>0</verstretch>
+              </sizepolicy>
+             </property>
+             <property name="text">
+              <string>От какой по счету беременности ребенок? На какой неделе родился? </string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QLineEdit" name="lineEdit_50">
+             <property name="sizePolicy">
+              <sizepolicy hsizetype="Preferred" vsizetype="Preferred">
+               <horstretch>0</horstretch>
+               <verstretch>0</verstretch>
+              </sizepolicy>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </item>
+         <item>
+          <layout class="QVBoxLayout" name="verticalLayout_136">
+           <item>
+            <widget class="QLabel" name="label_158">
+             <property name="text">
+              <string>Заболевания во время беременности </string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QLineEdit" name="lineEdit_51">
+             <property name="sizePolicy">
+              <sizepolicy hsizetype="Preferred" vsizetype="Preferred">
+               <horstretch>0</horstretch>
+               <verstretch>0</verstretch>
+              </sizepolicy>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </item>
+         <item>
+          <layout class="QVBoxLayout" name="verticalLayout_137">
+           <item>
+            <layout class="QVBoxLayout" name="verticalLayout_138">
+             <item>
+              <widget class="QLabel" name="label_159">
+               <property name="text">
+                <string>Смещение шейных позвонков — какие методы применяли для исправления?</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="label_160">
+               <property name="text">
+                <string>(ответьте на вопрос, если это имело место)</string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </item>
+           <item>
+            <widget class="QTextEdit" name="textEdit_23"/>
+           </item>
+          </layout>
+         </item>
+         <item>
+          <layout class="QVBoxLayout" name="verticalLayout_139">
+           <item>
+            <layout class="QVBoxLayout" name="verticalLayout_186">
+             <item>
+              <widget class="QLabel" name="label_161">
+               <property name="text">
+                <string>Диагноз, выставленный после родов (ответьте</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="label_162">
+               <property name="text">
+                <string>на вопрос, если это имело место) </string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </item>
+           <item>
+            <widget class="QTextEdit" name="textEdit_24"/>
+           </item>
+          </layout>
+         </item>
+        </layout>
+       </item>
+       <item>
+        <layout class="QGridLayout" name="gridLayout_95">
+         <item row="0" column="0">
+          <layout class="QVBoxLayout" name="verticalLayout_308">
+           <item>
+            <widget class="QLabel" name="label_387">
+             <property name="text">
+              <string>Баллы по шкале Апгар </string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QSpinBox" name="spinBox_10">
+             <property name="maximum">
+              <number>10</number>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </item>
+         <item row="1" column="0">
+          <layout class="QGridLayout" name="gridLayout_96">
+           <item row="0" column="0">
+            <widget class="QLabel" name="weight_14">
+             <property name="text">
+              <string>Сон, аппетит </string>
+             </property>
+            </widget>
+           </item>
+           <item row="0" column="1" colspan="2">
+            <widget class="QLabel" name="heightLabel_14">
+             <property name="text">
+              <string>Болел ли ковидом</string>
+             </property>
+            </widget>
+           </item>
+           <item row="1" column="0">
+            <widget class="QLineEdit" name="sleep"/>
+           </item>
+           <item row="1" column="1">
+            <widget class="QCheckBox" name="checkBox_280">
+             <property name="text">
+              <string>Да</string>
+             </property>
+            </widget>
+           </item>
+           <item row="1" column="2">
+            <widget class="QCheckBox" name="checkBox_281">
+             <property name="text">
+              <string>Нет</string>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </item>
+         <item row="2" column="0" colspan="2">
+          <layout class="QVBoxLayout" name="verticalLayout_309">
+           <item>
+            <widget class="QLabel" name="label_388">
+             <property name="text">
+              <string>До какого возраста ребенок сосал соску/грудь/бутылку? Использует ли ребенок что-то сейчас? </string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QLineEdit" name="lineEdit_139"/>
+           </item>
+          </layout>
+         </item>
+         <item row="3" column="0" colspan="2">
+          <layout class="QVBoxLayout" name="verticalLayout_310">
+           <item>
+            <layout class="QVBoxLayout" name="verticalLayout_311">
+             <item>
+              <widget class="QLabel" name="label_389">
+               <property name="text">
+                <string>Соматические заболевания (сердечно-сосудистые, бронхолегочные, эндокринные,</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="label_390">
+               <property name="text">
+                <string>болезни опорно-двигательного аппарата, желудочно-кишечного тракта, органов зрения, </string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="label_391">
+               <property name="text">
+                <string>слуха, нервной системы, мочеполовой системы и др) </string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </item>
+           <item>
+            <widget class="QTextEdit" name="textEdit_48"/>
+           </item>
+          </layout>
+         </item>
+         <item row="4" column="0" colspan="2">
+          <layout class="QVBoxLayout" name="verticalLayout_312">
+           <item>
+            <layout class="QVBoxLayout" name="verticalLayout_313">
+             <item>
+              <widget class="QLabel" name="label_392">
+               <property name="text">
+                <string>Мозговые заболевания, травмы головы (гидроцефалии, врожденные аномалии развития</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="label_393">
+               <property name="text">
+                <string>головного мозга, детский церебральный паралич, нарушения, вызванные внутриутробными</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="label_394">
+               <property name="text">
+                <string>инфекциями, группа заболеваний, вызванных поражением центральной нервной системы) </string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </item>
+           <item>
+            <widget class="QTextEdit" name="textEdit_49"/>
+           </item>
+          </layout>
+         </item>
+         <item row="5" column="0">
+          <layout class="QVBoxLayout" name="verticalLayout_314">
+           <item>
+            <layout class="QVBoxLayout" name="verticalLayout_315">
+             <item>
+              <widget class="QLabel" name="label_395">
+               <property name="text">
+                <string>Были ли частые поперхивания во время</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="label_396">
+               <property name="text">
+                <string>кормления и срыгивания? </string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </item>
+           <item>
+            <widget class="QLineEdit" name="lineEdit_140"/>
+           </item>
+          </layout>
+         </item>
+         <item row="5" column="1">
+          <layout class="QVBoxLayout" name="verticalLayout_316">
+           <item>
+            <layout class="QVBoxLayout" name="verticalLayout_317">
+             <item>
+              <widget class="QLabel" name="label_397">
+               <property name="text">
+                <string>Ползал ли ребенок? Ползал ли как “раненый солдат”</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="label_398">
+               <property name="text">
+                <string>(по-пластунски толкаясь одной ногой)? </string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </item>
+           <item>
+            <widget class="QLineEdit" name="lineEdit_141"/>
+           </item>
+          </layout>
+         </item>
+        </layout>
+       </item>
+       <item>
+        <layout class="QGridLayout" name="gridLayout_93">
+         <item row="2" column="0">
+          <layout class="QVBoxLayout" name="verticalLayout_297">
+           <item>
+            <layout class="QVBoxLayout" name="verticalLayout_298">
+             <item>
+              <widget class="QLabel" name="label_375">
+               <property name="text">
+                <string>На сколько ярко проявлялись</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="label_376">
+               <property name="text">
+                <string>«агу», «гу» и т. д.? </string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </item>
+           <item>
+            <widget class="QLineEdit" name="lineEdit_132"/>
+           </item>
+          </layout>
+         </item>
+         <item row="2" column="3">
+          <layout class="QVBoxLayout" name="verticalLayout_299">
+           <item>
+            <layout class="QVBoxLayout" name="verticalLayout_300">
+             <item>
+              <widget class="QLabel" name="label_377">
+               <property name="text">
+                <string>В каком возрасте появилась</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="label_378">
+               <property name="text">
+                <string>фраза?</string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </item>
+           <item>
+            <widget class="QLineEdit" name="lineEdit_133"/>
+           </item>
+          </layout>
+         </item>
+         <item row="0" column="0" colspan="4">
+          <layout class="QVBoxLayout" name="verticalLayout_301">
+           <item>
+            <widget class="QLabel" name="label_379">
+             <property name="text">
+              <string>Проводился ли специальный массаж? Для каких целей? </string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QLineEdit" name="lineEdit_134"/>
+           </item>
+          </layout>
+         </item>
+         <item row="4" column="0" colspan="4">
+          <layout class="QVBoxLayout" name="verticalLayout_302">
+           <item>
+            <layout class="QVBoxLayout" name="verticalLayout_303">
+             <item>
+              <widget class="QLabel" name="label_380">
+               <property name="text">
+                <string>Были ли недомогания или судороги у ребенка, сопровождающиеся высокой</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="label_381">
+               <property name="text">
+                <string>температурой? В каком возрасте? </string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </item>
+           <item>
+            <widget class="QLineEdit" name="lineEdit_135"/>
+           </item>
+          </layout>
+         </item>
+         <item row="3" column="0">
+          <layout class="QGridLayout" name="gridLayout_94">
+           <item row="0" column="0" colspan="2">
+            <widget class="QLabel" name="label_382">
+             <property name="text">
+              <string>Делались ли прививки? </string>
+             </property>
+            </widget>
+           </item>
+           <item row="1" column="0">
+            <widget class="QCheckBox" name="checkBox_278">
+             <property name="text">
+              <string>Да</string>
+             </property>
+            </widget>
+           </item>
+           <item row="1" column="1">
+            <widget class="QCheckBox" name="checkBox_279">
+             <property name="text">
+              <string>Нет</string>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </item>
+         <item row="1" column="0">
+          <layout class="QVBoxLayout" name="verticalLayout_304">
+           <item>
+            <widget class="QLabel" name="label_383">
+             <property name="text">
+              <string>В каком возрасте ребенок сел? </string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QLineEdit" name="lineEdit_136"/>
+           </item>
+          </layout>
+         </item>
+         <item row="1" column="2" colspan="2">
+          <layout class="QVBoxLayout" name="verticalLayout_305">
+           <item>
+            <widget class="QLabel" name="label_384">
+             <property name="text">
+              <string>В каком возрасте ребенок пошел? </string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QLineEdit" name="lineEdit_137"/>
+           </item>
+          </layout>
+         </item>
+         <item row="2" column="1" colspan="2">
+          <layout class="QVBoxLayout" name="verticalLayout_306">
+           <item>
+            <layout class="QVBoxLayout" name="verticalLayout_307">
+             <item>
+              <widget class="QLabel" name="label_385">
+               <property name="text">
+                <string>В каком возрасте появился лепет</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="label_386">
+               <property name="text">
+                <string>(«ба», «па», «ма»)?</string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </item>
+           <item>
+            <widget class="QLineEdit" name="lineEdit_138"/>
+           </item>
+          </layout>
+         </item>
+        </layout>
+       </item>
+       <item>
+        <widget class="QLabel" name="label_239">
+         <property name="text">
+          <string>Наличие у ребенка хронических заболеваний </string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <layout class="QGridLayout" name="gridLayout_90">
+         <item row="0" column="0">
+          <layout class="QGridLayout" name="gridLayout_91">
+           <item row="2" column="0">
+            <widget class="QCheckBox" name="checkBox_271">
+             <property name="text">
+              <string>Нет</string>
+             </property>
+            </widget>
+           </item>
+           <item row="1" column="0">
+            <widget class="QCheckBox" name="checkBox_272">
+             <property name="text">
+              <string>Сердечная недостаточность</string>
+             </property>
+            </widget>
+           </item>
+           <item row="1" column="1">
+            <widget class="QCheckBox" name="checkBox_273">
+             <property name="text">
+              <string>Эпилепсия</string>
+             </property>
+            </widget>
+           </item>
+           <item row="0" column="0">
+            <widget class="QCheckBox" name="checkBox_274">
+             <property name="text">
+              <string>Бронхиальная астма</string>
+             </property>
+            </widget>
+           </item>
+           <item row="1" column="2">
+            <widget class="QCheckBox" name="checkBox_275">
+             <property name="text">
+              <string>Нередкие пневмонии</string>
+             </property>
+            </widget>
+           </item>
+           <item row="0" column="2">
+            <widget class="QCheckBox" name="checkBox_276">
+             <property name="text">
+              <string>Нарушение обмена веществ</string>
+             </property>
+            </widget>
+           </item>
+           <item row="0" column="1">
+            <widget class="QCheckBox" name="checkBox_277">
+             <property name="text">
+              <string>Аллергия</string>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </item>
+         <item row="1" column="0">
+          <layout class="QVBoxLayout" name="verticalLayout_291">
+           <item>
+            <widget class="QLabel" name="label_368">
+             <property name="text">
+              <string>Какие слова / звукоподражание / фразы есть на данный момент? </string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QLineEdit" name="lineEdit_127"/>
+           </item>
+          </layout>
+         </item>
+         <item row="2" column="0">
+          <layout class="QVBoxLayout" name="verticalLayout_292">
+           <item>
+            <widget class="QLabel" name="label_369">
+             <property name="text">
+              <string>Как ребенок выражает просьбы? </string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QLineEdit" name="lineEdit_128"/>
+           </item>
+          </layout>
+         </item>
+         <item row="3" column="0">
+          <layout class="QGridLayout" name="gridLayout_92">
+           <item row="0" column="0">
+            <widget class="QLabel" name="label_370">
+             <property name="text">
+              <string>Ведущая рука </string>
+             </property>
+            </widget>
+           </item>
+           <item row="1" column="0">
+            <widget class="QLineEdit" name="lineEdit_129"/>
+           </item>
+          </layout>
+         </item>
+         <item row="4" column="0">
+          <layout class="QVBoxLayout" name="verticalLayout_293">
+           <item>
+            <widget class="QLabel" name="label_371">
+             <property name="text">
+              <string>Как ребенок ведет себя в новых местах?</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QLineEdit" name="lineEdit_130"/>
+           </item>
+          </layout>
+         </item>
+         <item row="5" column="0">
+          <layout class="QVBoxLayout" name="verticalLayout_294">
+           <item>
+            <widget class="QLabel" name="label_372">
+             <property name="text">
+              <string>Как ребенок общается в семье или с хорошо знакомыми людьми?</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QLineEdit" name="lineEdit_131"/>
+           </item>
+          </layout>
+         </item>
+         <item row="6" column="0">
+          <layout class="QVBoxLayout" name="verticalLayout_295">
+           <item>
+            <layout class="QVBoxLayout" name="verticalLayout_296">
+             <item>
+              <widget class="QLabel" name="label_373">
+               <property name="text">
+                <string>Есть ли в поведении ребенка какие-либо особенности, отличающие его от сверстников,</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="label_374">
+               <property name="text">
+                <string>на Ваш взгляд? </string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </item>
+           <item>
+            <widget class="QTextEdit" name="textEdit_47"/>
+           </item>
+          </layout>
+         </item>
+        </layout>
+       </item>
+       <item>
+        <layout class="QGridLayout" name="gridLayout_101">
+         <item row="0" column="0" colspan="2">
+          <layout class="QVBoxLayout" name="verticalLayout_319">
+           <item>
+            <layout class="QVBoxLayout" name="verticalLayout_320">
+             <item>
+              <widget class="QLabel" name="label_403">
+               <property name="text">
+                <string>Наблюдался ли ребенок у специалистов (лор/аллерголог/окулист/ортодонт/невролог/психиатр</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="label_404">
+               <property name="text">
+                <string>/психолог) и по какому поводу </string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </item>
+           <item>
+            <widget class="QTextEdit" name="textEdit_51"/>
+           </item>
+          </layout>
+         </item>
+         <item row="1" column="0" colspan="2">
+          <layout class="QVBoxLayout" name="verticalLayout_321">
+           <item>
+            <widget class="QLabel" name="label_405">
+             <property name="text">
+              <string>Отношение членов семьи к трудностям ребенка</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <layout class="QGridLayout" name="gridLayout_102">
+             <item row="0" column="0">
+              <widget class="QCheckBox" name="checkBox_291">
+               <property name="text">
+                <string>безразличие</string>
+               </property>
+              </widget>
+             </item>
+             <item row="0" column="1">
+              <widget class="QCheckBox" name="checkBox_292">
+               <property name="text">
+                <string>сопереживание</string>
+               </property>
+              </widget>
+             </item>
+             <item row="0" column="2" colspan="2">
+              <widget class="QCheckBox" name="checkBox_293">
+               <property name="text">
+                <string>постоянная фиксация внимания</string>
+               </property>
+              </widget>
+             </item>
+             <item row="1" column="0" colspan="3">
+              <widget class="QCheckBox" name="checkBox_294">
+               <property name="text">
+                <string>предъявление повышенных требований</string>
+               </property>
+              </widget>
+             </item>
+             <item row="1" column="3">
+              <widget class="QCheckBox" name="checkBox_295">
+               <property name="text">
+                <string>иное</string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </item>
+          </layout>
+         </item>
+         <item row="2" column="0" colspan="2">
+          <layout class="QVBoxLayout" name="verticalLayout_322">
+           <item>
+            <widget class="QLabel" name="label_406">
+             <property name="text">
+              <string>Доступны ли ребенку гаджеты? Сколько времени в день? </string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QLineEdit" name="lineEdit_142"/>
+           </item>
+          </layout>
+         </item>
+         <item row="3" column="0">
+          <layout class="QGridLayout" name="gridLayout_103">
+           <item row="0" column="0" colspan="2">
+            <widget class="QLabel" name="label_407">
+             <property name="text">
+              <string>Умеет ли ребенок кататься на самокате</string>
+             </property>
+            </widget>
+           </item>
+           <item row="1" column="0" colspan="2">
+            <widget class="QLabel" name="label_408">
+             <property name="text">
+              <string>/велосипеде/беговеле?</string>
+             </property>
+            </widget>
+           </item>
+           <item row="2" column="0">
+            <widget class="QCheckBox" name="checkBox_296">
+             <property name="text">
+              <string>Да</string>
+             </property>
+            </widget>
+           </item>
+           <item row="2" column="1">
+            <widget class="QCheckBox" name="checkBox_297">
+             <property name="text">
+              <string>Нет</string>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </item>
+         <item row="3" column="1">
+          <layout class="QGridLayout" name="gridLayout_104">
+           <item row="0" column="0" colspan="3">
+            <widget class="QLabel" name="label_409">
+             <property name="text">
+              <string>Любит ли кататься на горках? </string>
+             </property>
+            </widget>
+           </item>
+           <item row="1" column="0">
+            <widget class="QCheckBox" name="checkBox_298">
+             <property name="text">
+              <string>Да</string>
+             </property>
+            </widget>
+           </item>
+           <item row="1" column="1">
+            <widget class="QCheckBox" name="checkBox_299">
+             <property name="text">
+              <string>Нет</string>
+             </property>
+            </widget>
+           </item>
+           <item row="1" column="2">
+            <widget class="QCheckBox" name="checkBox_300">
+             <property name="text">
+              <string>Затрудняюсь ответить</string>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </item>
+         <item row="4" column="0" colspan="2">
+          <layout class="QVBoxLayout" name="verticalLayout_323">
+           <item>
+            <widget class="QLabel" name="label_410">
+             <property name="text">
+              <string>Любимые игры ребенка или игрушки? </string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QLineEdit" name="lineEdit_143"/>
+           </item>
+          </layout>
+         </item>
+         <item row="5" column="0" colspan="2">
+          <layout class="QVBoxLayout" name="verticalLayout_324">
+           <item>
+            <layout class="QVBoxLayout" name="verticalLayout_325">
+             <item>
+              <widget class="QLabel" name="label_411">
+               <property name="text">
+                <string>С кем и как ребенок предпочитает играть: </string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="label_412">
+               <property name="text">
+                <string>в одиночестве или в коллективе детей? </string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </item>
+           <item>
+            <widget class="QLineEdit" name="lineEdit_144"/>
+           </item>
+          </layout>
+         </item>
+         <item row="6" column="0">
+          <layout class="QGridLayout" name="gridLayout_105">
+           <item row="0" column="0" colspan="2">
+            <widget class="QLabel" name="label_413">
+             <property name="text">
+              <string>Умеет ли ребенок прыгать на двух ногах? </string>
+             </property>
+            </widget>
+           </item>
+           <item row="1" column="0">
+            <widget class="QCheckBox" name="checkBox_301">
+             <property name="text">
+              <string>Да</string>
+             </property>
+            </widget>
+           </item>
+           <item row="1" column="1">
+            <widget class="QCheckBox" name="checkBox_302">
+             <property name="text">
+              <string>Нет</string>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </item>
+         <item row="6" column="1">
+          <layout class="QGridLayout" name="gridLayout_106">
+           <item row="0" column="0" colspan="3">
+            <widget class="QLabel" name="label_414">
+             <property name="text">
+              <string>Проблематично ли одеть или раздеть ребенка? </string>
+             </property>
+            </widget>
+           </item>
+           <item row="1" column="0">
+            <widget class="QCheckBox" name="checkBox_303">
+             <property name="text">
+              <string>Да</string>
+             </property>
+            </widget>
+           </item>
+           <item row="1" column="1">
+            <widget class="QCheckBox" name="checkBox_304">
+             <property name="text">
+              <string>Нет</string>
+             </property>
+            </widget>
+           </item>
+           <item row="1" column="2">
+            <widget class="QCheckBox" name="checkBox_305">
+             <property name="text">
+              <string>Затрудняюсь ответить</string>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </item>
+        </layout>
+       </item>
+       <item>
+        <layout class="QGridLayout" name="gridLayout_97">
+         <item row="0" column="0">
+          <layout class="QGridLayout" name="gridLayout_98">
+           <item row="0" column="0" colspan="3">
+            <widget class="QLabel" name="label_399">
+             <property name="text">
+              <string>Сформированы ли навыки самообслуживания?</string>
+             </property>
+            </widget>
+           </item>
+           <item row="1" column="0">
+            <widget class="QCheckBox" name="checkBox_282">
+             <property name="text">
+              <string>Да</string>
+             </property>
+            </widget>
+           </item>
+           <item row="1" column="1">
+            <widget class="QCheckBox" name="checkBox_283">
+             <property name="text">
+              <string>Нет</string>
+             </property>
+            </widget>
+           </item>
+           <item row="1" column="2">
+            <widget class="QCheckBox" name="checkBox_284">
+             <property name="text">
+              <string>Затрудняюсь ответить</string>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </item>
+         <item row="0" column="1">
+          <layout class="QGridLayout" name="gridLayout_99">
+           <item row="0" column="0" colspan="3">
+            <widget class="QLabel" name="label_400">
+             <property name="text">
+              <string>Присутствует ли пищевая избирательность?</string>
+             </property>
+            </widget>
+           </item>
+           <item row="1" column="0">
+            <widget class="QCheckBox" name="checkBox_285">
+             <property name="text">
+              <string>Да</string>
+             </property>
+            </widget>
+           </item>
+           <item row="1" column="1">
+            <widget class="QCheckBox" name="checkBox_286">
+             <property name="text">
+              <string>Нет</string>
+             </property>
+            </widget>
+           </item>
+           <item row="1" column="2">
+            <widget class="QCheckBox" name="checkBox_287">
+             <property name="text">
+              <string>Затрудняюсь ответить</string>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </item>
+         <item row="1" column="0" colspan="2">
+          <layout class="QVBoxLayout" name="verticalLayout_318">
+           <item>
+            <widget class="QLabel" name="label_401">
+             <property name="text">
+              <string>Как спит ребенок? </string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QTextEdit" name="textEdit_50"/>
+           </item>
+          </layout>
+         </item>
+         <item row="2" column="0">
+          <layout class="QGridLayout" name="gridLayout_100">
+           <item row="0" column="0" colspan="3">
+            <widget class="QLabel" name="label_402">
+             <property name="text">
+              <string>Есть ли инстинкт самосохранения? </string>
+             </property>
+            </widget>
+           </item>
+           <item row="1" column="0">
+            <widget class="QCheckBox" name="checkBox_288">
+             <property name="text">
+              <string>Да</string>
+             </property>
+            </widget>
+           </item>
+           <item row="1" column="1">
+            <widget class="QCheckBox" name="checkBox_289">
+             <property name="text">
+              <string>Нет</string>
+             </property>
+            </widget>
+           </item>
+           <item row="1" column="2">
+            <widget class="QCheckBox" name="checkBox_290">
+             <property name="text">
+              <string>Затрудняюсь ответить</string>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </item>
+        </layout>
+       </item>
+       <item>
+        <widget class="QPushButton" name="doneButton">
+         <property name="text">
+          <string>Готово</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
